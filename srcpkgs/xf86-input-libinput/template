@@ -1,7 +1,7 @@
 # Template file for 'xf86-input-libinput'
 pkgname=xf86-input-libinput
 version=1.5.0
-revision=1
+revision=3
 build_style=gnu-configure
 hostmakedepends="pkg-config"
 makedepends="libinput-devel xorg-server-devel"
